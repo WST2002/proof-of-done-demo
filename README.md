@@ -30,4 +30,8 @@ Proof of Done also answers AI agents through Atlassian's MCP server, with three 
 
 Open an issue at https://github.com/WST2002/proof-of-done-demo/issues or email tripathiwageesha2002@gmail.com.
 
+## Terms
+
+Proof of Done for Jira and Proof of Done for Bitbucket are free to use, provided "as is", without warranty of any kind.
+
 Made by **Wageesha Tripathi** · [LinkedIn](https://www.linkedin.com/in/wst2002/) · [Email](mailto:tripathiwageesha2002@gmail.com) · [GitHub](https://github.com/WST2002)
