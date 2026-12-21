@@ -1,6 +1,6 @@
 # Proof of Done demo repository
 
-Four small pull requests for trying [Proof of Done for Jira](https://github.com/WST2002/proof-of-done-jira) in two minutes. Each one is merged and its CI is green, yet only one is really done.
+Four small pull requests for trying [Proof of Done for Jira](https://devpost.com/software/proof-of-done-for-jira) in two minutes. Each one is merged and its CI is green, yet only one is really done.
 
 | Pull request | What it does | What Proof of Done says |
 |---|---|---|
