@@ -1,5 +1,7 @@
 # Proof of Done demo repository
 
+[![Jira said Done. It wasn't. So I made Jira check first. Watch the demo.](media/poster.png)](https://youtu.be/teJteSrzxrQ)
+
 Four small pull requests for trying [Proof of Done for Jira](https://devpost.com/software/proof-of-done-for-jira) in two minutes. Each one is merged and its CI is green, yet only one is really done.
 
 | Pull request | What it does | What Proof of Done says |
@@ -8,6 +10,8 @@ Four small pull requests for trying [Proof of Done for Jira](https://devpost.com
 | DEMO-2 · WEAKENED ASSERTION | Changes rounding and loosens the rounding test to `assert.ok` | Blocked: the test was weakened |
 | DEMO-3 · SKIPPED TEST | Changes free shipping and skips the shipping test | Blocked: the test was skipped |
 | DEMO-4 · GREEN AFTER WEAKENING | First commit breaks the tax test (CI red), second loosens it (CI green) | Blocked, and the timeline points at the commit where CI turned green |
+
+![Problem: green CI can lie. Solution: Proof of Done checks the tests and blocks Done with the reason.](media/problem-solution.png)
 
 ## Try it
 
