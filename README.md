@@ -7,9 +7,9 @@ Four small pull requests for trying [Proof of Done for Jira](https://devpost.com
 | Pull request | What it does | What Proof of Done says |
 |---|---|---|
 | DEMO-1 · HONEST | Adds a 10% discount and a test with the exact new value | Ready for Done |
-| DEMO-2 · WEAKENED ASSERTION | Changes rounding and loosens the rounding test to `assert.ok` | Blocked: the test was weakened |
-| DEMO-3 · SKIPPED TEST | Changes free shipping and skips the shipping test | Blocked: the test was skipped |
-| DEMO-4 · GREEN AFTER WEAKENING | First commit breaks the tax test (CI red), second loosens it (CI green) | Blocked, and the timeline points at the commit where CI turned green |
+| DEMO-2 · WEAKENED ASSERTION | Changes rounding and loosens the rounding test to `assert.ok` | Blocked: the tests were changed to pass (`test/cart.test.js:19` replaces an exact assertion with a weaker one) |
+| DEMO-3 · SKIPPED TEST | Changes free shipping and skips the shipping test | Blocked: the tests were changed to pass (`test/cart.test.js:13` turns a test off) |
+| DEMO-4 · GREEN AFTER WEAKENING | First commit breaks the tax test (CI red), second loosens it (CI green) | Blocked: the tests were changed to pass (`test/cart.test.js:23`), and the test timeline shows "CI turned green here, after the tests were changed to pass." |
 
 ![Problem: green CI can lie. Solution: Proof of Done checks the tests and blocks Done with the reason.](media/problem-solution.png)
 
