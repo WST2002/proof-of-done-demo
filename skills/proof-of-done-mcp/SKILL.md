@@ -9,7 +9,7 @@ Proof of Done for Jira checks the pull requests behind a work item: merged, CI r
 
 ## Connect
 
-Server: `https://mcp.atlassian.com/forge/487a9b05-d2bc-4e8f-98ce-2c533e95676f` (a site admin enables it under Atlassian Administration → your site → Connected apps → Proof of Done for Jira → Tools). For example, in Claude Code:
+Server: `https://mcp.atlassian.com/forge/487a9b05-d2bc-4e8f-98ce-2c533e95676f` (a site admin enables it under Atlassian Administration → your site → Connected apps → Proof of Done for Jira → Tools → Enable tools). For example, in Claude Code:
 
 ```bash
 claude mcp add --transport http proof-of-done https://mcp.atlassian.com/forge/487a9b05-d2bc-4e8f-98ce-2c533e95676f
